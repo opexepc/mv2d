@@ -63,7 +63,7 @@ static int app_load_formulas(app_t *app)
 
     if
     (
-      app->conic_section_count <= CONIC_SECTION_MAX_COUNT
+      app->conic_section_count < CONIC_SECTION_MAX_COUNT
       && sscanf
       (
         buf,
