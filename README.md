@@ -6,6 +6,9 @@
 ![face example draw](demo/example_1.png)
 *example_1.png*  
 
+![flower example draw](demo/example_2.png)
+*example_2.png*  
+
 ### Support render:
   - conic sections
   - trigonometric functions
